@@ -9,7 +9,7 @@ package front
 import (
 	"errors"
 
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/ir"
 )
 
 // resolveTypeSpec resolves a written type to a module type handle. layout is

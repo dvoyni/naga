@@ -3,7 +3,7 @@ package irutil
 import (
 	"testing"
 
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/ir"
 )
 
 func TestDeduplicateEmits_RemovesEmptyEmits(t *testing.T) {

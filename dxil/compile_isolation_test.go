@@ -8,9 +8,9 @@ import (
 	"reflect"
 	"testing"
 
-	"github.com/gogpu/naga/dxil"
-	"github.com/gogpu/naga/ir"
-	"github.com/gogpu/naga/wgsl"
+	"github.com/dvoyni/naga/dxil"
+	"github.com/dvoyni/naga/ir"
+	"github.com/dvoyni/naga/wgsl"
 )
 
 // Local variables inside nested blocks. Compile's passes rewrite nested

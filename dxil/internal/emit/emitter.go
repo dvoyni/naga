@@ -6,12 +6,12 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/gogpu/naga/dxil/internal/module"
-	"github.com/gogpu/naga/dxil/internal/viewid"
-	"github.com/gogpu/naga/internal/consteval"
-	"github.com/gogpu/naga/internal/d3d"
-	"github.com/gogpu/naga/internal/typifier"
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/dxil/internal/module"
+	"github.com/dvoyni/naga/dxil/internal/viewid"
+	"github.com/dvoyni/naga/internal/consteval"
+	"github.com/dvoyni/naga/internal/d3d"
+	"github.com/dvoyni/naga/internal/typifier"
+	"github.com/dvoyni/naga/ir"
 )
 
 // outputStoreKey identifies a specific struct member within an

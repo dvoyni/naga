@@ -6,7 +6,7 @@ package dce
 import (
 	"testing"
 
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/ir"
 )
 
 // emitted reports whether some Emit of block, or of a block in it, covers h.

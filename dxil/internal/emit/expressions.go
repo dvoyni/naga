@@ -7,11 +7,11 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/gogpu/naga/dxil/internal/module"
-	"github.com/gogpu/naga/internal/consteval"
-	"github.com/gogpu/naga/internal/ssa"
-	"github.com/gogpu/naga/internal/unsupported"
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/dxil/internal/module"
+	"github.com/dvoyni/naga/internal/consteval"
+	"github.com/dvoyni/naga/internal/ssa"
+	"github.com/dvoyni/naga/internal/unsupported"
+	"github.com/dvoyni/naga/ir"
 )
 
 // DXIL OpClass-based function symbols. Per dxc DxilOperations.cpp,

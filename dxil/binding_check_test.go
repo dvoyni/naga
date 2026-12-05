@@ -5,7 +5,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/gogpu/naga/backend"
+	"github.com/dvoyni/naga/backend"
 )
 
 // TestMissingBindings (ADR-009 §6 rows 5 and 21): what a non-nil map leaves

@@ -4,7 +4,7 @@ import (
 	"regexp"
 	"testing"
 
-	"github.com/gogpu/naga/dxil/internal/module"
+	"github.com/dvoyni/naga/dxil/internal/module"
 )
 
 // LLVM's sdiv, udiv, srem and urem are undefined for a zero divisor and for

@@ -6,8 +6,8 @@ package dxil
 import (
 	"testing"
 
-	"github.com/gogpu/naga/backend"
-	"github.com/gogpu/naga/dxil/internal/container"
+	"github.com/dvoyni/naga/backend"
+	"github.com/dvoyni/naga/dxil/internal/container"
 )
 
 // TestPackedInputUsedMaskShiftedToItsColumns (P1-DXIL-095): ISG1's

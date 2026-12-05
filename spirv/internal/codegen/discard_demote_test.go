@@ -4,7 +4,7 @@ import (
 	"slices"
 	"testing"
 
-	"github.com/gogpu/naga/spirv/internal/spvenums"
+	"github.com/dvoyni/naga/spirv/internal/spvenums"
 )
 
 // SPIR-V opcode and capability of WGSL discard as demote-to-helper

@@ -3,8 +3,8 @@ package sroa
 import (
 	"testing"
 
-	"github.com/gogpu/naga/internal/ssa"
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/internal/ssa"
+	"github.com/dvoyni/naga/ir"
 )
 
 // sroaFunction returns a module and a function whose struct local (two i32

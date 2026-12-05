@@ -20,7 +20,7 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/gogpu/naga/internal/spvnames/gen"
+	"github.com/dvoyni/naga/internal/spvnames/gen"
 )
 
 func main() {

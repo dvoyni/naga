@@ -6,9 +6,9 @@ package glsl_test
 import (
 	"testing"
 
-	"github.com/gogpu/naga/glsl"
-	"github.com/gogpu/naga/ir"
-	"github.com/gogpu/naga/wgsl"
+	"github.com/dvoyni/naga/glsl"
+	"github.com/dvoyni/naga/ir"
+	"github.com/dvoyni/naga/wgsl"
 )
 
 // memoryDecorationsModule parses a storage module and sets the decorations of

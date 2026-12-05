@@ -1,6 +1,6 @@
 package consteval
 
-import "github.com/gogpu/naga/ir"
+import "github.com/dvoyni/naga/ir"
 
 // Relational evaluates all, any, isNan and isInf. all and any reduce a bool
 // vector to a bool and return a bool scalar unchanged. isNan and isInf are

@@ -4,8 +4,8 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/gogpu/naga/spirv"
-	"github.com/gogpu/naga/wgsl"
+	"github.com/dvoyni/naga/spirv"
+	"github.com/dvoyni/naga/wgsl"
 )
 
 const textureShader = `

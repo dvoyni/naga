@@ -14,8 +14,8 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/gogpu/naga/internal/ssa"
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/internal/ssa"
+	"github.com/dvoyni/naga/ir"
 )
 
 // Typifier holds the type of every expression of a function up to Len.

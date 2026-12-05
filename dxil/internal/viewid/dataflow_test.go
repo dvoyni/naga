@@ -3,8 +3,8 @@ package viewid
 import (
 	"testing"
 
-	"github.com/gogpu/naga/internal/ssa"
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/internal/ssa"
+	"github.com/dvoyni/naga/ir"
 )
 
 // Helper: make a module with scalar f32, vec3 f32, vec4 f32 types.

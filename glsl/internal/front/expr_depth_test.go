@@ -11,7 +11,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/ir"
 )
 
 const glslChainTemplate = "#version 450\nvoid main() { float v = 0.0%s; }\n"

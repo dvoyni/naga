@@ -11,7 +11,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/ir"
 )
 
 // vecOf returns the vector type of size over scalar.

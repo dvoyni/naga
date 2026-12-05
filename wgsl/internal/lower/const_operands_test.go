@@ -5,7 +5,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/gogpu/naga/wgsl/internal/parser"
+	"github.com/dvoyni/naga/wgsl/internal/parser"
 )
 
 // WGSL §arithmetic-expr: division and remainder are shader-creation errors

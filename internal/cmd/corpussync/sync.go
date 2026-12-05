@@ -9,7 +9,7 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/gogpu/naga/internal/testcorpus"
+	"github.com/dvoyni/naga/internal/testcorpus"
 )
 
 // upstreamRepository is recorded as the source of the vendored corpus.

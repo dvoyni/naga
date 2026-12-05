@@ -4,8 +4,8 @@ import (
 	"math"
 	"testing"
 
-	"github.com/gogpu/naga/spirv/internal/spvenums"
-	"github.com/gogpu/naga/wgsl"
+	"github.com/dvoyni/naga/spirv/internal/spvenums"
+	"github.com/dvoyni/naga/wgsl"
 )
 
 // TestMathBuiltinArgumentOrder verifies that GLSL.std.450 extended instructions

@@ -3,9 +3,9 @@ package viewid
 import (
 	"sort"
 
-	"github.com/gogpu/naga/internal/d3d"
-	"github.com/gogpu/naga/internal/typifier"
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/internal/d3d"
+	"github.com/dvoyni/naga/internal/typifier"
+	"github.com/dvoyni/naga/ir"
 )
 
 // scalarSet is a set of input-scalar indices that influence some value.

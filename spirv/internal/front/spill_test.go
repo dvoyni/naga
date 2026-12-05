@@ -3,7 +3,7 @@ package front
 import (
 	"testing"
 
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/ir"
 )
 
 // The spill and phi machinery (getExprHandle's out-of-scope path and

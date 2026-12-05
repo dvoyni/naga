@@ -4,10 +4,10 @@ import (
 	"slices"
 	"testing"
 
-	"github.com/gogpu/naga/frontend"
-	"github.com/gogpu/naga/ir"
-	"github.com/gogpu/naga/spirv/internal/spvenums"
-	"github.com/gogpu/naga/valid"
+	"github.com/dvoyni/naga/frontend"
+	"github.com/dvoyni/naga/ir"
+	"github.com/dvoyni/naga/spirv/internal/spvenums"
+	"github.com/dvoyni/naga/valid"
 )
 
 // combinedSamplerModuleGroups assembles what glslc emits for

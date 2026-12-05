@@ -12,8 +12,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/gogpu/naga/dxil/internal/module"
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/dxil/internal/module"
+	"github.com/dvoyni/naga/ir"
 )
 
 // ---------------------------------------------------------------------------

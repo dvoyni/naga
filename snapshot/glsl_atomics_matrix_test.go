@@ -28,9 +28,9 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/gogpu/naga/glsl"
-	"github.com/gogpu/naga/internal/testtools"
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/glsl"
+	"github.com/dvoyni/naga/internal/testtools"
+	"github.com/dvoyni/naga/ir"
 )
 
 // glslAtomicsMatrix is the matrix: the eight atomic memory functions on a

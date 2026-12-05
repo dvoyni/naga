@@ -4,8 +4,8 @@ import (
 	"fmt"
 	"testing"
 
-	"github.com/gogpu/naga/ir"
-	"github.com/gogpu/naga/valid"
+	"github.com/dvoyni/naga/ir"
+	"github.com/dvoyni/naga/valid"
 )
 
 // notInScope is Rust naga's ExpressionError::NotInScope text.

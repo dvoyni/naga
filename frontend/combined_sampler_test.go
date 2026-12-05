@@ -3,7 +3,7 @@ package frontend
 import (
 	"testing"
 
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/ir"
 )
 
 // TestCombinedImageSamplerZeroValueSplits pins the documented zero value: a

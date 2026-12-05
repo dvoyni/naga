@@ -3,7 +3,7 @@ package dxil
 import (
 	"testing"
 
-	"github.com/gogpu/naga/dxil/internal/module"
+	"github.com/dvoyni/naga/dxil/internal/module"
 )
 
 // A run-time index into an array value picks its element with a select

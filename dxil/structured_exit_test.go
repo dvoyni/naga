@@ -7,7 +7,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/gogpu/naga/dxil/internal/module"
+	"github.com/dvoyni/naga/dxil/internal/module"
 )
 
 // brTargets returns the names of the blocks bb's terminator branches to.

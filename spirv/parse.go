@@ -3,9 +3,9 @@ package spirv
 import (
 	"errors"
 
-	"github.com/gogpu/naga/frontend"
-	"github.com/gogpu/naga/ir"
-	"github.com/gogpu/naga/spirv/internal/front"
+	"github.com/dvoyni/naga/frontend"
+	"github.com/dvoyni/naga/ir"
+	"github.com/dvoyni/naga/spirv/internal/front"
 )
 
 // ParseOptions configures [Parse]. The zero value is Rust naga's

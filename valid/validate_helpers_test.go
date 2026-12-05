@@ -3,7 +3,7 @@ package valid
 import (
 	"errors"
 
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/ir"
 )
 
 // validateErrs is Validate returning its errors as a slice, nil when the

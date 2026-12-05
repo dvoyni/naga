@@ -8,7 +8,7 @@ import (
 	"os"
 	"strings"
 
-	"github.com/gogpu/naga/internal/spvnames"
+	"github.com/dvoyni/naga/internal/spvnames"
 )
 
 var opcodeNames = map[uint16]string{

@@ -6,7 +6,7 @@ package emit
 import (
 	"testing"
 
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/ir"
 )
 
 // TestCanInlineCallee pins the Phase 1 inline eligibility gate, which is

@@ -7,7 +7,7 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/gogpu/naga/backend"
+	"github.com/dvoyni/naga/backend"
 )
 
 func TestErrorf(t *testing.T) {

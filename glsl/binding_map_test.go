@@ -4,8 +4,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/gogpu/naga/glsl"
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/glsl"
+	"github.com/dvoyni/naga/ir"
 )
 
 // TestBindingMapMissingEntry: on a version with explicit bindings, a

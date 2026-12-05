@@ -11,7 +11,7 @@ import (
 	"fmt"
 	"math"
 
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/ir"
 )
 
 // Limits of the preprocessor. They bound untrusted input: a macro bomb or a

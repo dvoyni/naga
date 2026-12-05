@@ -5,8 +5,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/gogpu/naga/ir"
-	"github.com/gogpu/naga/spirv/internal/spvenums"
+	"github.com/dvoyni/naga/ir"
+	"github.com/dvoyni/naga/spirv/internal/spvenums"
 )
 
 // typeDefinition asserts a type id was parsed to the expected handle and

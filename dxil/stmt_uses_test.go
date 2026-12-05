@@ -4,7 +4,7 @@ import (
 	"slices"
 	"testing"
 
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/ir"
 )
 
 // TestBlockUses pins what the reachability scan and the signature-usage

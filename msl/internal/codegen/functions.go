@@ -5,9 +5,9 @@ import (
 	"math"
 	"sort"
 
-	"github.com/gogpu/naga/backend"
-	"github.com/gogpu/naga/internal/unsupported"
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/backend"
+	"github.com/dvoyni/naga/internal/unsupported"
+	"github.com/dvoyni/naga/ir"
 )
 
 // blockEndsWithReturn checks if a block's control flow always ends with a return.

@@ -5,7 +5,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/ir"
 )
 
 // preprocessOK runs the preprocessor and fails the test on any diagnostic.

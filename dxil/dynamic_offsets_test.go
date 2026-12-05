@@ -4,7 +4,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/gogpu/naga/dxil/internal/module"
+	"github.com/dvoyni/naga/dxil/internal/module"
 )
 
 // A storage buffer with a dynamic offset adds the offset, from the constant

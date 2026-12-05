@@ -1,7 +1,7 @@
 package front
 
 import (
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/ir"
 )
 
 // lookupVariable is one entry of the SPIR-V global variable table: the IR

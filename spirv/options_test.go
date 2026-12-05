@@ -3,7 +3,7 @@ package spirv
 import (
 	"testing"
 
-	"github.com/gogpu/naga/backend"
+	"github.com/dvoyni/naga/backend"
 )
 
 func TestZeroInitializeWorkgroupMemoryModeReachesCodegen(t *testing.T) {

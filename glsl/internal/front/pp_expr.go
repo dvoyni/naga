@@ -3,7 +3,7 @@ package front
 import (
 	"math"
 
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/ir"
 )
 
 // ifParser evaluates a preprocessor integer expression over int and

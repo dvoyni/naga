@@ -3,7 +3,7 @@ package ssa
 import (
 	"testing"
 
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/ir"
 )
 
 // kindName names the case of a type switch over ir kinds that kind takes.

@@ -1,6 +1,6 @@
 package irutil
 
-import "github.com/gogpu/naga/ir"
+import "github.com/dvoyni/naga/ir"
 
 // DeduplicateEmits removes duplicate and redundant Emit statements from all functions.
 // An Emit is redundant if its range is already covered by a previous Emit in the same block.

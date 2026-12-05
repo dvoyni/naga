@@ -5,8 +5,8 @@ import (
 	"os/exec"
 	"testing"
 
-	"github.com/gogpu/naga/internal/testtools"
-	"github.com/gogpu/naga/spirv/internal/spvenums"
+	"github.com/dvoyni/naga/internal/testtools"
+	"github.com/dvoyni/naga/spirv/internal/spvenums"
 )
 
 // TestVec2IfElseCacheBug reproduces the exact pattern from path_tiling.wgsl:

@@ -5,8 +5,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/gogpu/naga/backend"
-	"github.com/gogpu/naga/hlsl"
+	"github.com/dvoyni/naga/backend"
+	"github.com/dvoyni/naga/hlsl"
 )
 
 const immediatesShader = `

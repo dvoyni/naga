@@ -7,7 +7,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/gogpu/naga/internal/testtools"
+	"github.com/dvoyni/naga/internal/testtools"
 )
 
 // countZerosShader takes countLeadingZeros and countTrailingZeros of u32,

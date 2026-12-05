@@ -6,7 +6,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/gogpu/naga/spirv/internal/spvenums"
+	"github.com/dvoyni/naga/spirv/internal/spvenums"
 )
 
 // FuzzParse feeds arbitrary bytes to Parse: it must return a module or an

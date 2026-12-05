@@ -9,7 +9,7 @@ package front
 import (
 	"fmt"
 
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/ir"
 )
 
 // lower lowers expr in position pos. ok is false when the expression yields

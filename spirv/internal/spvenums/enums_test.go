@@ -6,7 +6,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/gogpu/naga/spirv/internal/spvenums/gen"
+	"github.com/dvoyni/naga/spirv/internal/spvenums/gen"
 )
 
 // TestEnumsMatchVendoredGrammar regenerates enums.go from the vendored

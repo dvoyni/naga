@@ -7,12 +7,12 @@ import (
 	"slices"
 	"testing"
 
-	"github.com/gogpu/naga/backend"
-	"github.com/gogpu/naga/dxil/internal/container"
-	"github.com/gogpu/naga/dxil/internal/module"
-	"github.com/gogpu/naga/dxil/internal/viewid"
-	"github.com/gogpu/naga/ir"
-	"github.com/gogpu/naga/wgsl"
+	"github.com/dvoyni/naga/backend"
+	"github.com/dvoyni/naga/dxil/internal/container"
+	"github.com/dvoyni/naga/dxil/internal/module"
+	"github.com/dvoyni/naga/dxil/internal/viewid"
+	"github.com/dvoyni/naga/ir"
+	"github.com/dvoyni/naga/wgsl"
 )
 
 func TestCompile_NilModule(t *testing.T) {

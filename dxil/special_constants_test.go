@@ -3,7 +3,7 @@ package dxil
 import (
 	"testing"
 
-	"github.com/gogpu/naga/dxil/internal/module"
+	"github.com/dvoyni/naga/dxil/internal/module"
 )
 
 // With SpecialConstantsBinding, a vertex stage adds first_vertex and

@@ -6,10 +6,10 @@ import (
 	"io"
 	"os"
 
-	"github.com/gogpu/naga/backend"
-	"github.com/gogpu/naga/dxil"
-	"github.com/gogpu/naga/ir"
-	"github.com/gogpu/naga/wgsl"
+	"github.com/dvoyni/naga/backend"
+	"github.com/dvoyni/naga/dxil"
+	"github.com/dvoyni/naga/ir"
+	"github.com/dvoyni/naga/wgsl"
 )
 
 // epFailure is an entry point dxil.Compile refused.

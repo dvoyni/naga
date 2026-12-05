@@ -7,7 +7,7 @@ package front
 import (
 	"strconv"
 
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/ir"
 )
 
 // resetMeta sets the per-shader metadata defaults, Rust naga's

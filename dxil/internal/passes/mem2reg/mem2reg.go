@@ -50,7 +50,7 @@
 package mem2reg
 
 import (
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/ir"
 )
 
 // Run promotes promotable scalar local variables in fn to SSA form.

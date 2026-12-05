@@ -10,7 +10,7 @@ package front
 import (
 	"testing"
 
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/ir"
 )
 
 // expandedBuiltin injects name, picks the overload with params and calls it

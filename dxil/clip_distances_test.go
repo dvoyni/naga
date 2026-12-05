@@ -9,7 +9,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/gogpu/naga/backend"
+	"github.com/dvoyni/naga/backend"
 )
 
 // clipDistancesSource is a vertex shader writing @builtin(clip_distances)

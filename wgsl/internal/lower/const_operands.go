@@ -3,8 +3,8 @@ package lower
 import (
 	"fmt"
 
-	"github.com/gogpu/naga/ir"
-	"github.com/gogpu/naga/wgsl/internal/parser"
+	"github.com/dvoyni/naga/ir"
+	"github.com/dvoyni/naga/wgsl/internal/parser"
 )
 
 // The notes cite the rule behind the two errors below; a lowerer note is a

@@ -10,9 +10,9 @@ package front
 import (
 	"testing"
 
-	"github.com/gogpu/naga/ir"
-	"github.com/gogpu/naga/spirv"
-	"github.com/gogpu/naga/valid"
+	"github.com/dvoyni/naga/ir"
+	"github.com/dvoyni/naga/spirv"
+	"github.com/dvoyni/naga/valid"
 )
 
 // onlyEntry returns the module's single entry point.

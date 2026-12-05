@@ -1,6 +1,6 @@
 package consteval
 
-import "github.com/gogpu/naga/ir"
+import "github.com/dvoyni/naga/ir"
 
 // binary evaluates a binary expression; operations with a matrix operand
 // follow Rust naga's binary_op (matrix +/- matrix, matrix * scalar, the

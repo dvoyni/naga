@@ -8,13 +8,13 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/gogpu/naga"
-	"github.com/gogpu/naga/backend"
-	"github.com/gogpu/naga/glsl"
-	"github.com/gogpu/naga/hlsl"
-	"github.com/gogpu/naga/internal/testtools"
-	"github.com/gogpu/naga/ir"
-	"github.com/gogpu/naga/msl"
+	"github.com/dvoyni/naga"
+	"github.com/dvoyni/naga/backend"
+	"github.com/dvoyni/naga/glsl"
+	"github.com/dvoyni/naga/hlsl"
+	"github.com/dvoyni/naga/internal/testtools"
+	"github.com/dvoyni/naga/ir"
+	"github.com/dvoyni/naga/msl"
 )
 
 // referenceTally counts outcomes for one backend.

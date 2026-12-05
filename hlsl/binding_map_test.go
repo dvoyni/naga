@@ -5,9 +5,9 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/gogpu/naga/backend"
-	"github.com/gogpu/naga/hlsl"
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/backend"
+	"github.com/dvoyni/naga/hlsl"
+	"github.com/dvoyni/naga/ir"
 )
 
 // TestMissingBindings (ADR-009 §6 rows 5 and 21): a nil BindingMap places

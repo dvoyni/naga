@@ -9,8 +9,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/gogpu/naga/backend"
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/backend"
+	"github.com/dvoyni/naga/ir"
 )
 
 // compileOnMetal compiles code with the Metal compiler where there is one

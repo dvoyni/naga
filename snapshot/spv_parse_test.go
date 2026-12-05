@@ -7,10 +7,10 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/gogpu/naga/ir"
-	"github.com/gogpu/naga/spirv"
-	"github.com/gogpu/naga/valid"
-	"github.com/gogpu/naga/wgsl"
+	"github.com/dvoyni/naga/ir"
+	"github.com/dvoyni/naga/spirv"
+	"github.com/dvoyni/naga/valid"
+	"github.com/dvoyni/naga/wgsl"
 )
 
 // parseSPVCorpus parses one binary of the derived corpus and validates the

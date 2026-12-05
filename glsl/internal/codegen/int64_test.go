@@ -7,8 +7,8 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/gogpu/naga/ir"
-	"github.com/gogpu/naga/wgsl"
+	"github.com/dvoyni/naga/ir"
+	"github.com/dvoyni/naga/wgsl"
 )
 
 // TestRefuseInt64 refuses 64-bit integer types and literals, as Rust

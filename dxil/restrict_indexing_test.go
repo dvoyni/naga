@@ -5,9 +5,9 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/gogpu/naga/backend"
-	"github.com/gogpu/naga/dxil/internal/emit"
-	"github.com/gogpu/naga/dxil/internal/module"
+	"github.com/dvoyni/naga/backend"
+	"github.com/dvoyni/naga/dxil/internal/emit"
+	"github.com/dvoyni/naga/dxil/internal/module"
 )
 
 // A binding that restricts indexing, a root CBV, which D3D12 doesn't bounds

@@ -5,8 +5,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/gogpu/naga/spirv/internal/spvenums"
-	"github.com/gogpu/naga/valid"
+	"github.com/dvoyni/naga/spirv/internal/spvenums"
+	"github.com/dvoyni/naga/valid"
 )
 
 // storageModule assembles a module of constants u32 constants and functions

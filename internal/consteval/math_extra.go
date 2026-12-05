@@ -3,7 +3,7 @@ package consteval
 import (
 	"math"
 
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/ir"
 )
 
 // Built-ins the WGSL specification marks @const but Rust naga v30 does not

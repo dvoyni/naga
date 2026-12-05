@@ -7,9 +7,9 @@ import (
 	"regexp"
 	"testing"
 
-	"github.com/gogpu/naga/backend"
-	"github.com/gogpu/naga/dxil"
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/backend"
+	"github.com/dvoyni/naga/dxil"
+	"github.com/dvoyni/naga/ir"
 )
 
 // dxilAtNeededModel compiles as dxil.Compile does and, when the entry point

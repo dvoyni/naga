@@ -6,7 +6,7 @@ package lower
 import (
 	"testing"
 
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/ir"
 )
 
 // TestCompoundAssignThroughPointerParameterLoads: `*p += x` and `(*p)++` with p

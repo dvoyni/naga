@@ -10,9 +10,9 @@ import (
 	"sync/atomic"
 	"testing"
 
-	"github.com/gogpu/naga/dxil"
-	"github.com/gogpu/naga/internal/dxcvalidator"
-	"github.com/gogpu/naga/wgsl"
+	"github.com/dvoyni/naga/dxil"
+	"github.com/dvoyni/naga/internal/dxcvalidator"
+	"github.com/dvoyni/naga/wgsl"
 )
 
 // stackMoveShader is a small compute shader; any valid container works, the

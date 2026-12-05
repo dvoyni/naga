@@ -3,7 +3,7 @@ package irutil
 import (
 	"fmt"
 
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/ir"
 )
 
 // CheckWorkgroupSizesResolved reports, wrapping ir.ErrUnresolvedOverride, an

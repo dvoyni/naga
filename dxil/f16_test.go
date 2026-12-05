@@ -6,8 +6,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/gogpu/naga/backend"
-	"github.com/gogpu/naga/dxil/internal/module"
+	"github.com/dvoyni/naga/backend"
+	"github.com/dvoyni/naga/dxil/internal/module"
 )
 
 // An f16 is a native 16-bit value, as DXC writes one with

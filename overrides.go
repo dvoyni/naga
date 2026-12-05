@@ -6,10 +6,10 @@ package naga
 import (
 	"errors"
 
-	"github.com/gogpu/naga/backend"
-	"github.com/gogpu/naga/internal/overrides"
-	"github.com/gogpu/naga/ir"
-	"github.com/gogpu/naga/valid"
+	"github.com/dvoyni/naga/backend"
+	"github.com/dvoyni/naga/internal/overrides"
+	"github.com/dvoyni/naga/ir"
+	"github.com/dvoyni/naga/valid"
 )
 
 // PipelineConstants are the values of pipeline-overridable constants

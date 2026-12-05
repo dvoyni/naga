@@ -6,7 +6,7 @@ package dxil
 import (
 	"testing"
 
-	"github.com/gogpu/naga/backend"
+	"github.com/dvoyni/naga/backend"
 )
 
 // subgroupAny and subgroupAll return a bool, the i1 that dx.op.waveAnyTrue

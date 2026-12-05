@@ -13,7 +13,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/ir"
 )
 
 // This file is the enumeration of the IR's sum types that the kind tests of

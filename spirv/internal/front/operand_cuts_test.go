@@ -4,7 +4,7 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/gogpu/naga/spirv/internal/spvenums"
+	"github.com/dvoyni/naga/spirv/internal/spvenums"
 )
 
 // TestEveryOperandReadIsGuarded cuts each instruction of the decoder after

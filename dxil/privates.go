@@ -6,9 +6,9 @@ package dxil
 import (
 	"fmt"
 
-	"github.com/gogpu/naga/internal/typifier"
-	"github.com/gogpu/naga/internal/unsupported"
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/internal/typifier"
+	"github.com/dvoyni/naga/internal/unsupported"
+	"github.com/dvoyni/naga/ir"
 )
 
 // lowerPrivatesToLocals turns every var<private> an entry point uses into a

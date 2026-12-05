@@ -3,7 +3,7 @@ package codegen
 import (
 	"testing"
 
-	"github.com/gogpu/naga/spirv/internal/spvenums"
+	"github.com/dvoyni/naga/spirv/internal/spvenums"
 )
 
 // TestInt16SPIRV: a 16-bit integer type declares Int16 and the 16-bit

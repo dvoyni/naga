@@ -4,9 +4,9 @@ import (
 	"strconv"
 	"testing"
 
-	"github.com/gogpu/naga/ir"
-	"github.com/gogpu/naga/spirv/internal/spvenums"
-	"github.com/gogpu/naga/valid"
+	"github.com/dvoyni/naga/ir"
+	"github.com/dvoyni/naga/spirv/internal/spvenums"
+	"github.com/dvoyni/naga/valid"
 )
 
 // bodyModule assembles a module with a fixed set of types, constants and one

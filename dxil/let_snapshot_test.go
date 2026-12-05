@@ -5,8 +5,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/gogpu/naga/dxil/internal/emit"
-	"github.com/gogpu/naga/dxil/internal/module"
+	"github.com/dvoyni/naga/dxil/internal/emit"
+	"github.com/dvoyni/naga/dxil/internal/module"
 )
 
 // straightLineStores runs the instructions of a function without branches

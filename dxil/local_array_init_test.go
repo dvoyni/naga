@@ -6,7 +6,7 @@ package dxil
 import (
 	"testing"
 
-	"github.com/gogpu/naga/dxil/internal/module"
+	"github.com/dvoyni/naga/dxil/internal/module"
 )
 
 // A local var with a constant initializer that is read by index keeps the

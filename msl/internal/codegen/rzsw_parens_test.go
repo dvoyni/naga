@@ -3,7 +3,7 @@ package codegen
 import (
 	"testing"
 
-	"github.com/gogpu/naga/backend"
+	"github.com/dvoyni/naga/backend"
 )
 
 // TestReadZeroSkipWriteTernaryIsParenthesized (P0-MSL-104): a ReadZeroSkipWrite access is

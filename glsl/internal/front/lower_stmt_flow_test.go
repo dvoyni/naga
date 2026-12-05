@@ -8,8 +8,8 @@ package front
 import (
 	"testing"
 
-	"github.com/gogpu/naga/ir"
-	"github.com/gogpu/naga/valid"
+	"github.com/dvoyni/naga/ir"
+	"github.com/dvoyni/naga/valid"
 )
 
 // TestLoopShapes checks that the loop forms parse into a module the validator

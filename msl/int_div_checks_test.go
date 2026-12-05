@@ -8,8 +8,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/gogpu/naga/msl"
-	"github.com/gogpu/naga/wgsl"
+	"github.com/dvoyni/naga/msl"
+	"github.com/dvoyni/naga/wgsl"
 )
 
 // TestSkipIntDivChecks: Options.SkipIntDivChecks writes integer `/` and `%`

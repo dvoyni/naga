@@ -3,7 +3,7 @@ package registry
 import (
 	"testing"
 
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/ir"
 )
 
 // TestNewTypeRegistryFrom: existing types keep their handles and are found

@@ -6,7 +6,7 @@ package codegen
 import (
 	"fmt"
 
-	"github.com/gogpu/naga/backend"
+	"github.com/dvoyni/naga/backend"
 )
 
 // ErrorKind categorizes HLSL compilation errors.

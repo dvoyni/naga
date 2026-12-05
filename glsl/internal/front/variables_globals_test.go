@@ -10,9 +10,9 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/gogpu/naga/frontend"
-	"github.com/gogpu/naga/ir"
-	"github.com/gogpu/naga/valid"
+	"github.com/dvoyni/naga/frontend"
+	"github.com/dvoyni/naga/ir"
+	"github.com/dvoyni/naga/valid"
 )
 
 // builtinsOf collects the builtin values of an entry point's arguments and

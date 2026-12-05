@@ -4,7 +4,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/gogpu/naga/valid"
+	"github.com/dvoyni/naga/valid"
 )
 
 // Rust naga checks binding collisions per entry point, among the globals it

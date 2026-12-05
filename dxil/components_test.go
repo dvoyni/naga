@@ -3,7 +3,7 @@ package dxil
 import (
 	"testing"
 
-	"github.com/gogpu/naga/dxil/internal/module"
+	"github.com/dvoyni/naga/dxil/internal/module"
 )
 
 // countBinOps returns the number of binary operations op in fn.

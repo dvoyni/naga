@@ -4,7 +4,7 @@ import (
 	"encoding/binary"
 	"testing"
 
-	"github.com/gogpu/naga/wgsl"
+	"github.com/dvoyni/naga/wgsl"
 )
 
 // countZerosShader takes countLeadingZeros and countTrailingZeros of u32,

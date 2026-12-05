@@ -1,6 +1,6 @@
 package backend
 
-import "github.com/gogpu/naga/ir"
+import "github.com/dvoyni/naga/ir"
 
 // EntryPointResultStructName returns the fallback name Rust naga's namer gives
 // an anonymous entry point result struct (proc/namer.rs, name_types): the

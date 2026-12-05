@@ -7,12 +7,12 @@ import (
 	"testing"
 	"time"
 
-	"github.com/gogpu/naga/frontend"
-	"github.com/gogpu/naga/hlsl"
-	"github.com/gogpu/naga/ir"
-	"github.com/gogpu/naga/msl"
-	"github.com/gogpu/naga/spirv"
-	"github.com/gogpu/naga/valid"
+	"github.com/dvoyni/naga/frontend"
+	"github.com/dvoyni/naga/hlsl"
+	"github.com/dvoyni/naga/ir"
+	"github.com/dvoyni/naga/msl"
+	"github.com/dvoyni/naga/spirv"
+	"github.com/dvoyni/naga/valid"
 )
 
 const fragmentSource = `#version 450

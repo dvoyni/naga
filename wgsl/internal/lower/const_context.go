@@ -4,9 +4,9 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/gogpu/naga/internal/consteval"
-	"github.com/gogpu/naga/ir"
-	"github.com/gogpu/naga/wgsl/internal/parser"
+	"github.com/dvoyni/naga/internal/consteval"
+	"github.com/dvoyni/naga/ir"
+	"github.com/dvoyni/naga/wgsl/internal/parser"
 )
 
 // The module const context is Rust naga's ExpressionContextType::Constant(None):

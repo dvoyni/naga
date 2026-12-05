@@ -3,9 +3,9 @@ package dxil
 import (
 	"testing"
 
-	"github.com/gogpu/naga/ir"
-	"github.com/gogpu/naga/valid"
-	"github.com/gogpu/naga/wgsl"
+	"github.com/dvoyni/naga/ir"
+	"github.com/dvoyni/naga/valid"
+	"github.com/dvoyni/naga/wgsl"
 )
 
 // TestZeroInitWorkgroupMemory checks that the prologue stores zero to the

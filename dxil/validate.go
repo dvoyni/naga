@@ -4,8 +4,8 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/gogpu/naga/internal/dxcvalidator"
-	"github.com/gogpu/naga/internal/dxcvalidator/bitcheck"
+	"github.com/dvoyni/naga/internal/dxcvalidator"
+	"github.com/dvoyni/naga/internal/dxcvalidator/bitcheck"
 )
 
 // ValidationLevel selects how deeply Validate inspects a DXIL container.

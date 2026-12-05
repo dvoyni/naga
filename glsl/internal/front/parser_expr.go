@@ -1,6 +1,6 @@
 package front
 
-import "github.com/gogpu/naga/ir"
+import "github.com/dvoyni/naga/ir"
 
 // This file parses expressions: primary, postfix, unary, binary, ternary,
 // assignment and the comma operator, Rust naga's parser/expressions.rs. The

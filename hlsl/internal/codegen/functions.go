@@ -10,8 +10,8 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/gogpu/naga/backend"
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/backend"
+	"github.com/dvoyni/naga/ir"
 )
 
 // HLSL semantic constants.

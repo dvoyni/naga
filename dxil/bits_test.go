@@ -8,8 +8,8 @@ import (
 	"strconv"
 	"testing"
 
-	"github.com/gogpu/naga/dxil/internal/module"
-	"github.com/gogpu/naga/internal/testtools"
+	"github.com/dvoyni/naga/dxil/internal/module"
+	"github.com/dvoyni/naga/internal/testtools"
 )
 
 // DXIL's FirstbitHi (33) and FirstbitSHi (34) count from the most significant

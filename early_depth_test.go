@@ -5,9 +5,9 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/gogpu/naga/glsl"
-	"github.com/gogpu/naga/spirv"
-	"github.com/gogpu/naga/wgsl"
+	"github.com/dvoyni/naga/glsl"
+	"github.com/dvoyni/naga/spirv"
+	"github.com/dvoyni/naga/wgsl"
 )
 
 // TestEarlyDepthTest: @early_depth_test is Rust naga's EarlyDepthTest,

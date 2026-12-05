@@ -3,7 +3,7 @@ package emit
 import (
 	"testing"
 
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/ir"
 )
 
 // Unit tests for BUG-DXIL-026 helpers.

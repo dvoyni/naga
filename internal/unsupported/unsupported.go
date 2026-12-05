@@ -8,7 +8,7 @@ package unsupported
 import (
 	"fmt"
 
-	"github.com/gogpu/naga/backend"
+	"github.com/dvoyni/naga/backend"
 )
 
 // Errorf formats an error as fmt.Errorf does (%w included) and makes it

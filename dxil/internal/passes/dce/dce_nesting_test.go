@@ -6,7 +6,7 @@ package dce
 import (
 	"testing"
 
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/ir"
 )
 
 // nestedLoops builds depth loops nested in each other, each leaving through

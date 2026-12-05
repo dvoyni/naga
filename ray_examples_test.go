@@ -6,14 +6,14 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/gogpu/naga/backend"
-	"github.com/gogpu/naga/dxil"
-	"github.com/gogpu/naga/hlsl"
-	"github.com/gogpu/naga/ir"
-	"github.com/gogpu/naga/msl"
-	"github.com/gogpu/naga/spirv"
-	"github.com/gogpu/naga/valid"
-	"github.com/gogpu/naga/wgsl"
+	"github.com/dvoyni/naga/backend"
+	"github.com/dvoyni/naga/dxil"
+	"github.com/dvoyni/naga/hlsl"
+	"github.com/dvoyni/naga/ir"
+	"github.com/dvoyni/naga/msl"
+	"github.com/dvoyni/naga/spirv"
+	"github.com/dvoyni/naga/valid"
+	"github.com/dvoyni/naga/wgsl"
 )
 
 // rayExamplesDir holds gfx-rs/wgpu's ray query example shaders (vendored,

@@ -43,7 +43,7 @@ package front
 import (
 	"errors"
 
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/ir"
 )
 
 // subgroupFamily is the GL_KHR_shader_subgroup_* extension a builtin belongs

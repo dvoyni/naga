@@ -7,7 +7,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/gogpu/naga/glsl"
+	"github.com/dvoyni/naga/glsl"
 )
 
 // TestPrimitiveIndexCastAndExtension: gl_PrimitiveID is an int and GLSL ES has

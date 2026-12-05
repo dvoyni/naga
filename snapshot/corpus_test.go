@@ -10,8 +10,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/gogpu/naga/internal/testcorpus"
-	"github.com/gogpu/naga/valid"
+	"github.com/dvoyni/naga/internal/testcorpus"
+	"github.com/dvoyni/naga/valid"
 )
 
 // Test corpus layout (ADR-006). This file is the only place that knows it.

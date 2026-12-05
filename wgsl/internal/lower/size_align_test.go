@@ -3,7 +3,7 @@ package lower
 import (
 	"testing"
 
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/ir"
 )
 
 // findStruct returns the lowered struct type with the given name.

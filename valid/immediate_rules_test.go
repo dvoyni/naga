@@ -3,7 +3,7 @@ package valid_test
 import (
 	"testing"
 
-	"github.com/gogpu/naga/valid"
+	"github.com/dvoyni/naga/valid"
 )
 
 // TestImmediateTypes: the store type of a var<immediate> holds no array, as

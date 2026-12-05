@@ -3,7 +3,7 @@ package lower
 import (
 	"testing"
 
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/ir"
 )
 
 // The arguments of a texture call depend on the texture's type: an arrayed

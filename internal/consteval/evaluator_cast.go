@@ -1,6 +1,6 @@
 package consteval
 
-import "github.com/gogpu/naga/ir"
+import "github.com/dvoyni/naga/ir"
 
 // CastArray converts the leaf scalars of the const-expression h to the
 // scalar type to, as Rust naga's cast_array does for WGSL's automatic

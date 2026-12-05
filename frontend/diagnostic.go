@@ -3,7 +3,7 @@
 // vocabulary and the combined image sampler policy with its binding remap.
 package frontend
 
-import "github.com/gogpu/naga/ir"
+import "github.com/dvoyni/naga/ir"
 
 // Diagnostic is a message about a span: a range of source text, or of the
 // binary module for a binary frontend.

@@ -1,6 +1,6 @@
 package front
 
-import "github.com/gogpu/naga/ir"
+import "github.com/dvoyni/naga/ir"
 
 // glslToken is one classified GLSL token: a literal, an identifier, punctuation,
 // a keyword or a type name, with its place in the source.

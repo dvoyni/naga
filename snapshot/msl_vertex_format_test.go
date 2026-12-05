@@ -4,7 +4,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/gogpu/naga/msl"
+	"github.com/dvoyni/naga/msl"
 )
 
 // Rust serializes naga_types::VertexFormat with serde(rename_all =

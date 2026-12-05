@@ -16,14 +16,14 @@ import (
 	"sort"
 	"testing"
 
-	"github.com/gogpu/naga/glsl"
-	"github.com/gogpu/naga/hlsl"
-	"github.com/gogpu/naga/internal/overrides"
-	"github.com/gogpu/naga/internal/testtools"
-	"github.com/gogpu/naga/ir"
-	"github.com/gogpu/naga/msl"
-	"github.com/gogpu/naga/spirv"
-	"github.com/gogpu/naga/valid"
+	"github.com/dvoyni/naga/glsl"
+	"github.com/dvoyni/naga/hlsl"
+	"github.com/dvoyni/naga/internal/overrides"
+	"github.com/dvoyni/naga/internal/testtools"
+	"github.com/dvoyni/naga/ir"
+	"github.com/dvoyni/naga/msl"
+	"github.com/dvoyni/naga/spirv"
+	"github.com/dvoyni/naga/valid"
 )
 
 // glslMustParse is the set of vendored GLSL sources the frontend must parse

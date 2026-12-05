@@ -1,6 +1,6 @@
 package front
 
-import "github.com/gogpu/naga/ir"
+import "github.com/dvoyni/naga/ir"
 
 // This file parses declarations: variable declaration lists, function
 // prototypes and definitions, interface blocks, precision statements and the

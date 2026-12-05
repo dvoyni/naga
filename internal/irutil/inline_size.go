@@ -1,6 +1,6 @@
 package irutil
 
-import "github.com/gogpu/naga/ir"
+import "github.com/dvoyni/naga/ir"
 
 // InlinedEntryPointSizes returns, for each entry point of the module, the
 // size its body would have after InlineUserFunctions: its own expressions

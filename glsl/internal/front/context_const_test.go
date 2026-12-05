@@ -10,8 +10,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/gogpu/naga/internal/consteval"
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/internal/consteval"
+	"github.com/dvoyni/naga/ir"
 )
 
 // appendRawExpr appends an expression without the constant evaluator, so the

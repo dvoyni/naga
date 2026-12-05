@@ -8,12 +8,12 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/gogpu/naga/backend"
-	"github.com/gogpu/naga/glsl/internal/codegen"
-	"github.com/gogpu/naga/internal/entrypoint"
-	"github.com/gogpu/naga/internal/irutil"
-	"github.com/gogpu/naga/internal/unsupported"
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/backend"
+	"github.com/dvoyni/naga/glsl/internal/codegen"
+	"github.com/dvoyni/naga/internal/entrypoint"
+	"github.com/dvoyni/naga/internal/irutil"
+	"github.com/dvoyni/naga/internal/unsupported"
+	"github.com/dvoyni/naga/ir"
 )
 
 // Version represents a GLSL version.

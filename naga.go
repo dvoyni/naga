@@ -45,9 +45,9 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/gogpu/naga/spirv"
-	"github.com/gogpu/naga/valid"
-	"github.com/gogpu/naga/wgsl"
+	"github.com/dvoyni/naga/spirv"
+	"github.com/dvoyni/naga/valid"
+	"github.com/dvoyni/naga/wgsl"
 )
 
 // CompileOptions configures shader compilation.

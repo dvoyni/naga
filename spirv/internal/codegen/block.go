@@ -1,6 +1,6 @@
 package codegen
 
-import "github.com/gogpu/naga/spirv/internal/spvenums"
+import "github.com/dvoyni/naga/spirv/internal/spvenums"
 
 // Block represents a SPIR-V basic block under construction.
 // Instructions are appended via Push; the block is not yet terminated.

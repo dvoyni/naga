@@ -6,8 +6,8 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/gogpu/naga/internal/testtools"
-	"github.com/gogpu/naga/spirv/internal/spvenums"
+	"github.com/dvoyni/naga/internal/testtools"
+	"github.com/dvoyni/naga/spirv/internal/spvenums"
 )
 
 // A switch's merge block is reachable whenever a case leaves the switch:

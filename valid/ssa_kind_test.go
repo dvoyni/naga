@@ -4,8 +4,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/gogpu/naga/internal/ssa"
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/internal/ssa"
+	"github.com/dvoyni/naga/ir"
 )
 
 // TestValidateRejectsSSAKinds checks that a module holding one of the DXIL

@@ -4,7 +4,7 @@ import (
 	"encoding/binary"
 	"testing"
 
-	"github.com/gogpu/naga/spirv/internal/spvenums"
+	"github.com/dvoyni/naga/spirv/internal/spvenums"
 )
 
 func TestModuleBuilder_MinimalModule(t *testing.T) {

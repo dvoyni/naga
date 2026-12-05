@@ -3,7 +3,7 @@ package lower
 import (
 	"testing"
 
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/ir"
 )
 
 // A var declared without an initializer inside a loop body is a new zero

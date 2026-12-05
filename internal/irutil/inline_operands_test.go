@@ -6,8 +6,8 @@ package irutil_test
 import (
 	"testing"
 
-	"github.com/gogpu/naga/internal/irutil"
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/internal/irutil"
+	"github.com/dvoyni/naga/ir"
 )
 
 // TestInlineRemapsEveryStatementOperand inlines helpers whose bodies hold the

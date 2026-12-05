@@ -4,8 +4,8 @@ import (
 	"encoding/binary"
 	"testing"
 
-	"github.com/gogpu/naga/ir"
-	"github.com/gogpu/naga/spirv/internal/spvenums"
+	"github.com/dvoyni/naga/ir"
+	"github.com/dvoyni/naga/spirv/internal/spvenums"
 )
 
 // =============================================================================

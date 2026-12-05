@@ -11,7 +11,7 @@ package front
 // capability (double, cube-array textures, 2D multisampled arrays) must not be
 // requested by a shader that never uses them (builtins.rs:74-100).
 
-import "github.com/gogpu/naga/ir"
+import "github.com/dvoyni/naga/ir"
 
 // The scalar types the catalog is built from. Rust spells them as constants
 // (Scalar::F32, Scalar::I32, Scalar::U32, Scalar::BOOL, Scalar::F64).

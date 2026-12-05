@@ -3,7 +3,7 @@ package codegen
 import (
 	"testing"
 
-	"github.com/gogpu/naga/spirv/internal/spvenums"
+	"github.com/dvoyni/naga/spirv/internal/spvenums"
 )
 
 // spvValueOrigin describes where the value stored to the single variable at

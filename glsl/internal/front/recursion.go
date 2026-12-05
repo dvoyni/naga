@@ -7,7 +7,7 @@ package front
 // N not found") and MSL/HLSL emit a call to a function declared later or not
 // at all (deep validation, 2026-11-15, card P1-GLSLIN-005).
 
-import "github.com/gogpu/naga/ir"
+import "github.com/dvoyni/naga/ir"
 
 // rejectRecursiveCalls reports the first cycle in the module's call graph as a
 // *ParseError at the declaration of the function that closes it. The graph

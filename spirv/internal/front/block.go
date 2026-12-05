@@ -1,7 +1,7 @@
 package front
 
 import (
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/ir"
 )
 
 // lookupExpression is one entry of the SPIR-V expression id table (Rust

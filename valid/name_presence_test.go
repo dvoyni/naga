@@ -3,8 +3,8 @@ package valid_test
 import (
 	"testing"
 
-	"github.com/gogpu/naga/ir"
-	"github.com/gogpu/naga/valid"
+	"github.com/dvoyni/naga/ir"
+	"github.com/dvoyni/naga/valid"
 )
 
 // namePresenceModule is a small module that exercises every entity the IR

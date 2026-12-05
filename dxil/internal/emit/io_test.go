@@ -3,8 +3,8 @@ package emit
 import (
 	"testing"
 
-	"github.com/gogpu/naga/internal/ssa"
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/internal/ssa"
+	"github.com/dvoyni/naga/ir"
 )
 
 // TestIsArgRead_UnusedArgument verifies that isArgRead returns false for

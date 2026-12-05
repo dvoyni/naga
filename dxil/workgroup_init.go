@@ -3,7 +3,7 @@ package dxil
 import (
 	"slices"
 
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/ir"
 )
 
 // zeroInitWorkgroupMemory makes compute entry point ep store zero to every

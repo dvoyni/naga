@@ -3,7 +3,7 @@ package valid_test
 import (
 	"testing"
 
-	"github.com/gogpu/naga/valid"
+	"github.com/dvoyni/naga/valid"
 )
 
 // TestSelectTypes: select takes a bool condition with scalar or vector

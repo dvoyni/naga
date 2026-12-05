@@ -6,7 +6,7 @@ package codegen
 import (
 	"strings"
 
-	"github.com/gogpu/naga/internal/d3d"
+	"github.com/dvoyni/naga/internal/d3d"
 )
 
 // reservedKeywords is an alias to the authoritative keyword map in the

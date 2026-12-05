@@ -3,7 +3,7 @@ package irutil
 import (
 	"testing"
 
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/ir"
 )
 
 // leafFunction has two expressions and a return: size 3.

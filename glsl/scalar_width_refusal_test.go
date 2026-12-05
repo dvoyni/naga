@@ -7,8 +7,8 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/gogpu/naga/backend"
-	"github.com/gogpu/naga/glsl"
+	"github.com/dvoyni/naga/backend"
+	"github.com/dvoyni/naga/glsl"
 )
 
 // TestScalarWidthRefusalIsUnsupported: SupportedCapabilities lists

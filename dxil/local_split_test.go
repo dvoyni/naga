@@ -8,9 +8,9 @@ import (
 	"slices"
 	"testing"
 
-	"github.com/gogpu/naga/internal/irutil"
-	"github.com/gogpu/naga/ir"
-	"github.com/gogpu/naga/valid"
+	"github.com/dvoyni/naga/internal/irutil"
+	"github.com/dvoyni/naga/ir"
+	"github.com/dvoyni/naga/valid"
 )
 
 // splitLocalsModule lowers src and runs splitLocalVariables on its entry

@@ -7,7 +7,7 @@ package front
 import (
 	"testing"
 
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/ir"
 )
 
 // TestTypeInnerDebugSpellings is the Debug rendering of a TypeName token's

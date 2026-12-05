@@ -1,8 +1,8 @@
 package viewid
 
 import (
-	"github.com/gogpu/naga/internal/d3d"
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/internal/d3d"
+	"github.com/dvoyni/naga/ir"
 )
 
 // walkBlock recursively walks a statement block, updating local variable

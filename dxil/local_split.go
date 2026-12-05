@@ -8,10 +8,10 @@ import (
 	"maps"
 	"slices"
 
-	"github.com/gogpu/naga/internal/irutil"
-	"github.com/gogpu/naga/internal/typifier"
-	"github.com/gogpu/naga/internal/unsupported"
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/internal/irutil"
+	"github.com/dvoyni/naga/internal/typifier"
+	"github.com/dvoyni/naga/internal/unsupported"
+	"github.com/dvoyni/naga/ir"
 )
 
 // splitLocalVariables gives every function-local aggregate of fn the shape

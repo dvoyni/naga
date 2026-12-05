@@ -7,7 +7,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/gogpu/naga/glsl"
+	"github.com/dvoyni/naga/glsl"
 )
 
 // TestFloat16IsRefused: GLSL has no 16-bit float type and Rust naga's

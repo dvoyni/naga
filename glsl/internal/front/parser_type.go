@@ -1,6 +1,6 @@
 package front
 
-import "github.com/gogpu/naga/ir"
+import "github.com/dvoyni/naga/ir"
 
 // This file parses types, array specifiers and the qualifier lists, Rust naga's
 // parser/types.rs.

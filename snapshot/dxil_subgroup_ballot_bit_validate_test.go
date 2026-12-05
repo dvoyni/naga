@@ -12,9 +12,9 @@ package snapshot_test
 import (
 	"testing"
 
-	"github.com/gogpu/naga/dxil"
-	"github.com/gogpu/naga/glsl"
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/dxil"
+	"github.com/dvoyni/naga/glsl"
+	"github.com/dvoyni/naga/ir"
 )
 
 func TestDxilSubgroupBallotBitValidate(t *testing.T) {

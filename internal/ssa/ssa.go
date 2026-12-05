@@ -17,7 +17,7 @@
 // accepting it.
 package ssa
 
-import "github.com/gogpu/naga/ir"
+import "github.com/dvoyni/naga/ir"
 
 // Alias stands for another expression of the same function: its value is
 // the value of Source.

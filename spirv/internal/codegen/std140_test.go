@@ -7,7 +7,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/gogpu/naga/internal/testtools"
+	"github.com/dvoyni/naga/internal/testtools"
 )
 
 // Two-row matrices in uniform buffers are declared std140-compatible, which

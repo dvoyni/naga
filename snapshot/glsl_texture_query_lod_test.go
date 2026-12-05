@@ -37,13 +37,13 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/gogpu/naga/backend"
-	"github.com/gogpu/naga/glsl"
-	"github.com/gogpu/naga/hlsl"
-	"github.com/gogpu/naga/internal/testtools"
-	"github.com/gogpu/naga/ir"
-	"github.com/gogpu/naga/msl"
-	"github.com/gogpu/naga/spirv"
+	"github.com/dvoyni/naga/backend"
+	"github.com/dvoyni/naga/glsl"
+	"github.com/dvoyni/naga/hlsl"
+	"github.com/dvoyni/naga/internal/testtools"
+	"github.com/dvoyni/naga/ir"
+	"github.com/dvoyni/naga/msl"
+	"github.com/dvoyni/naga/spirv"
 )
 
 // glslTextureQueryLodMatrix is the matrix: the sampler classes glslang accepts

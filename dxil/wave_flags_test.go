@@ -6,7 +6,7 @@ package dxil
 import (
 	"testing"
 
-	"github.com/gogpu/naga/backend"
+	"github.com/dvoyni/naga/backend"
 )
 
 // compileValidateEach compiles every entry point of src and validates it

@@ -9,10 +9,10 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/gogpu/naga/dxil/internal/emit"
-	"github.com/gogpu/naga/internal/irutil"
-	"github.com/gogpu/naga/internal/typifier"
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/dxil/internal/emit"
+	"github.com/dvoyni/naga/internal/irutil"
+	"github.com/dvoyni/naga/internal/typifier"
+	"github.com/dvoyni/naga/ir"
 )
 
 // scalarizeWorkgroupMemory splits every workgroup variable entry point ep

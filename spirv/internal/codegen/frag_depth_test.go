@@ -7,9 +7,9 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/gogpu/naga/backend"
-	"github.com/gogpu/naga/internal/testtools"
-	"github.com/gogpu/naga/wgsl"
+	"github.com/dvoyni/naga/backend"
+	"github.com/dvoyni/naga/internal/testtools"
+	"github.com/dvoyni/naga/wgsl"
 )
 
 // With ClampFragDepth, a fragment entry point stores frag_depth clamped to

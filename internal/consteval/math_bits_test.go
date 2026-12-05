@@ -5,7 +5,7 @@ import (
 	"math"
 	"testing"
 
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/ir"
 )
 
 func u32s(x uint32) Value { return Scalar(ir.LiteralU32(x)) }

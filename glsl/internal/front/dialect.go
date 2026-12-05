@@ -10,8 +10,8 @@ import (
 	"fmt"
 	"strconv"
 
-	"github.com/gogpu/naga/frontend"
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/frontend"
+	"github.com/dvoyni/naga/ir"
 )
 
 // dialect is the language of a source: its #version number and profile. The

@@ -5,7 +5,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/gogpu/naga/valid"
+	"github.com/dvoyni/naga/valid"
 )
 
 // TestParseNestingLimits checks the public error of Rust naga's nesting

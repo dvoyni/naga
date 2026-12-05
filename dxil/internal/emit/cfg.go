@@ -3,7 +3,7 @@
 
 package emit
 
-import "github.com/gogpu/naga/dxil/internal/module"
+import "github.com/dvoyni/naga/dxil/internal/module"
 
 // removeUnreachableBlocks drops the blocks of fn that no path from the entry
 // block reaches, renumbering the branch targets and phi predecessors of the

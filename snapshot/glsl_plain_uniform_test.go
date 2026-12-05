@@ -21,12 +21,12 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/gogpu/naga/frontend"
-	"github.com/gogpu/naga/glsl"
-	"github.com/gogpu/naga/hlsl"
-	"github.com/gogpu/naga/internal/testtools"
-	"github.com/gogpu/naga/ir"
-	"github.com/gogpu/naga/msl"
+	"github.com/dvoyni/naga/frontend"
+	"github.com/dvoyni/naga/glsl"
+	"github.com/dvoyni/naga/hlsl"
+	"github.com/dvoyni/naga/internal/testtools"
+	"github.com/dvoyni/naga/ir"
+	"github.com/dvoyni/naga/msl"
 )
 
 // plainUniformCase is one dialect's plain-uniform shader together with the same

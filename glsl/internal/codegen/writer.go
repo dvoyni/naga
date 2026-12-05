@@ -7,12 +7,12 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/gogpu/naga/backend"
-	"github.com/gogpu/naga/internal/entrypoint"
-	"github.com/gogpu/naga/internal/textutil"
-	"github.com/gogpu/naga/internal/typifier"
-	"github.com/gogpu/naga/internal/unsupported"
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/backend"
+	"github.com/dvoyni/naga/internal/entrypoint"
+	"github.com/dvoyni/naga/internal/textutil"
+	"github.com/dvoyni/naga/internal/typifier"
+	"github.com/dvoyni/naga/internal/unsupported"
+	"github.com/dvoyni/naga/ir"
 )
 
 // nameKey identifies an IR entity for name lookup.

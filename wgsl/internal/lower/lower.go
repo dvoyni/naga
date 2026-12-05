@@ -7,12 +7,12 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/gogpu/naga/internal/consteval"
-	"github.com/gogpu/naga/internal/irutil"
-	"github.com/gogpu/naga/internal/registry"
-	"github.com/gogpu/naga/internal/typifier"
-	"github.com/gogpu/naga/ir"
-	"github.com/gogpu/naga/wgsl/internal/parser"
+	"github.com/dvoyni/naga/internal/consteval"
+	"github.com/dvoyni/naga/internal/irutil"
+	"github.com/dvoyni/naga/internal/registry"
+	"github.com/dvoyni/naga/internal/typifier"
+	"github.com/dvoyni/naga/ir"
+	"github.com/dvoyni/naga/wgsl/internal/parser"
 )
 
 // Warning represents a compiler warning (not an error).

@@ -9,10 +9,10 @@ package front
 import (
 	"errors"
 
-	"github.com/gogpu/naga/internal/consteval"
-	"github.com/gogpu/naga/internal/irutil"
-	"github.com/gogpu/naga/internal/typifier"
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/internal/consteval"
+	"github.com/dvoyni/naga/internal/irutil"
+	"github.com/dvoyni/naga/internal/typifier"
+	"github.com/dvoyni/naga/ir"
 )
 
 // exprPosKind is the kind of an exprPos.

@@ -3,12 +3,12 @@ package emit
 import (
 	"fmt"
 
-	"github.com/gogpu/naga/dxil/internal/module"
-	"github.com/gogpu/naga/internal/d3d"
-	"github.com/gogpu/naga/internal/irutil"
-	"github.com/gogpu/naga/internal/ssa"
-	"github.com/gogpu/naga/internal/unsupported"
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/dxil/internal/module"
+	"github.com/dvoyni/naga/internal/d3d"
+	"github.com/dvoyni/naga/internal/irutil"
+	"github.com/dvoyni/naga/internal/ssa"
+	"github.com/dvoyni/naga/internal/unsupported"
+	"github.com/dvoyni/naga/ir"
 )
 
 // emitFunctionBody emits the statements in the function body.

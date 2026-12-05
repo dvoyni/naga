@@ -3,7 +3,7 @@ package consteval
 import (
 	"math"
 
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/ir"
 )
 
 // arith performs float arithmetic in one WGSL float type, rounding after

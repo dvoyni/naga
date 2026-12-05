@@ -6,8 +6,8 @@ package codegen
 import (
 	"fmt"
 
-	"github.com/gogpu/naga/ir"
-	"github.com/gogpu/naga/spirv/internal/spvenums"
+	"github.com/dvoyni/naga/ir"
+	"github.com/dvoyni/naga/spirv/internal/spvenums"
 )
 
 // fragDepthRangeAt is where the range of a frag_depth clamp is: members

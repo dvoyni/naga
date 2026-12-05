@@ -3,8 +3,8 @@ package lower
 import (
 	"testing"
 
-	"github.com/gogpu/naga/ir"
-	"github.com/gogpu/naga/valid"
+	"github.com/dvoyni/naga/ir"
+	"github.com/dvoyni/naga/valid"
 )
 
 // TestAtomicStoreValueEmittedBeforeStore: atomicStore of a computed value

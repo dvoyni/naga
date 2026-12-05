@@ -1,6 +1,6 @@
 package entrypoint
 
-import "github.com/gogpu/naga/ir"
+import "github.com/dvoyni/naga/ir"
 
 // stages is a set of shader stages, Rust naga's valid::ShaderStages.
 type stages uint8

@@ -7,7 +7,7 @@ import (
 	"slices"
 	"testing"
 
-	"github.com/gogpu/naga/internal/testtools"
+	"github.com/dvoyni/naga/internal/testtools"
 )
 
 var builtinOperand = regexp.MustCompile(`BuiltIn [A-Za-z]+`)

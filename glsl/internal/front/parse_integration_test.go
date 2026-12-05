@@ -5,9 +5,9 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/gogpu/naga/ir"
-	"github.com/gogpu/naga/spirv"
-	"github.com/gogpu/naga/valid"
+	"github.com/dvoyni/naga/ir"
+	"github.com/dvoyni/naga/spirv"
+	"github.com/dvoyni/naga/valid"
 )
 
 // TestParseMinimalFragment is the first end-to-end check of the frontend: a

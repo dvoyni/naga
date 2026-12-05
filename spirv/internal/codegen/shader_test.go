@@ -7,10 +7,10 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/gogpu/naga/internal/testtools"
-	"github.com/gogpu/naga/ir"
-	"github.com/gogpu/naga/spirv/internal/spvenums"
-	"github.com/gogpu/naga/wgsl"
+	"github.com/dvoyni/naga/internal/testtools"
+	"github.com/dvoyni/naga/ir"
+	"github.com/dvoyni/naga/spirv/internal/spvenums"
+	"github.com/dvoyni/naga/wgsl"
 )
 
 // TestCompileVertexShader tests end-to-end compilation of a vertex shader with vertex attributes.

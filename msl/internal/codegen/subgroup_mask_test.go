@@ -10,8 +10,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/gogpu/naga/internal/subgroupmask"
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/internal/subgroupmask"
+	"github.com/dvoyni/naga/ir"
 )
 
 // TestMSL_SubgroupMaskBuiltins: each mask argument becomes a kernel local

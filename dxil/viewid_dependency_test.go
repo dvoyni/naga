@@ -7,9 +7,9 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/gogpu/naga/backend"
-	"github.com/gogpu/naga/dxil/internal/viewid"
-	"github.com/gogpu/naga/internal/typifier"
+	"github.com/dvoyni/naga/backend"
+	"github.com/dvoyni/naga/dxil/internal/viewid"
+	"github.com/dvoyni/naga/internal/typifier"
 )
 
 // viewIndexVS reads @builtin(view_index) and forwards it into the position,

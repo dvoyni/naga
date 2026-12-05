@@ -4,8 +4,8 @@
 package naga
 
 import (
-	"github.com/gogpu/naga/internal/irutil"
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/internal/irutil"
+	"github.com/dvoyni/naga/ir"
 )
 
 // KeepUnused selects whether Compact keeps the functions, global variables

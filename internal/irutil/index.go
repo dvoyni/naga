@@ -6,7 +6,7 @@ package irutil
 import (
 	"fmt"
 
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/ir"
 )
 
 // IndexableLengthOf returns the length of a vector (its size), a matrix (its

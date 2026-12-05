@@ -6,11 +6,11 @@ package msl
 import (
 	"fmt"
 
-	"github.com/gogpu/naga/backend"
-	"github.com/gogpu/naga/internal/entrypoint"
-	"github.com/gogpu/naga/internal/unsupported"
-	"github.com/gogpu/naga/ir"
-	"github.com/gogpu/naga/msl/internal/codegen"
+	"github.com/dvoyni/naga/backend"
+	"github.com/dvoyni/naga/internal/entrypoint"
+	"github.com/dvoyni/naga/internal/unsupported"
+	"github.com/dvoyni/naga/ir"
+	"github.com/dvoyni/naga/msl/internal/codegen"
 )
 
 // Version represents an MSL language version.

@@ -7,8 +7,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/gogpu/naga/internal/irutil"
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/internal/irutil"
+	"github.com/dvoyni/naga/ir"
 )
 
 // TestInlineReinitializesCalleeLocalsPerCall: WGSL creates a function's

@@ -5,8 +5,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/gogpu/naga/frontend"
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/frontend"
+	"github.com/dvoyni/naga/ir"
 )
 
 // parseError parses source and returns its *ParseError.

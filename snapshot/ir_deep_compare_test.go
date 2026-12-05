@@ -5,7 +5,7 @@ import (
 	"math"
 	"strconv"
 
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/ir"
 )
 
 // mapRonScalarKind maps RON scalar kind string to ir.ScalarKind.

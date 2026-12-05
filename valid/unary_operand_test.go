@@ -3,7 +3,7 @@ package valid_test
 import (
 	"testing"
 
-	"github.com/gogpu/naga/valid"
+	"github.com/dvoyni/naga/valid"
 )
 
 // TestUnaryOperandTypes: a unary operator takes a scalar or a vector of the

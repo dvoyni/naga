@@ -11,7 +11,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/gogpu/naga/internal/testtools"
+	"github.com/dvoyni/naga/internal/testtools"
 )
 
 // spvTargetEnv is the environment the corpus binaries were assembled for. It

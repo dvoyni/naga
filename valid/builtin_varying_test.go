@@ -3,7 +3,7 @@ package valid
 import (
 	"testing"
 
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/ir"
 )
 
 // TestBuiltinVaryingStageAndType pins the stage, direction and type rules of

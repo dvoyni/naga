@@ -5,7 +5,7 @@ import (
 	"slices"
 	"testing"
 
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/ir"
 )
 
 // geWant describes one expected global expression: its kind, the f32 value of a

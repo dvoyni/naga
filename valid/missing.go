@@ -1,7 +1,7 @@
 package valid
 
 import (
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/ir"
 )
 
 // MissingCapabilities returns the capabilities module needs that supported

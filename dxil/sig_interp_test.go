@@ -7,8 +7,8 @@ import (
 	"os"
 	"testing"
 
-	"github.com/gogpu/naga/backend"
-	"github.com/gogpu/naga/dxil/internal/container"
+	"github.com/dvoyni/naga/backend"
+	"github.com/dvoyni/naga/dxil/internal/container"
 )
 
 // fragmentSystemValuesFS reads every fragment system value that sits in the

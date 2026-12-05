@@ -3,7 +3,7 @@ package front
 import (
 	"math"
 
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/ir"
 )
 
 // lookupConstant is one entry of the SPIR-V constant id table: the IR constant

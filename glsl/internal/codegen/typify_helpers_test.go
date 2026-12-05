@@ -3,8 +3,8 @@ package codegen
 import (
 	"testing"
 
-	"github.com/gogpu/naga/internal/typifier"
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/internal/typifier"
+	"github.com/dvoyni/naga/ir"
 )
 
 // setTestFunction makes fn the function w writes, typed as Compile types it.

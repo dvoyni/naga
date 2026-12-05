@@ -24,9 +24,9 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/gogpu/naga/glsl"
-	"github.com/gogpu/naga/internal/testtools"
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/glsl"
+	"github.com/dvoyni/naga/internal/testtools"
+	"github.com/dvoyni/naga/ir"
 )
 
 // glslDeclarationRulesMatrix is the matrix: the shared-variable rule, the

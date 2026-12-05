@@ -4,7 +4,7 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/gogpu/naga/valid"
+	"github.com/dvoyni/naga/valid"
 )
 
 // TestModuleInfoGlobalUses: ModuleInfo records per function and entry point

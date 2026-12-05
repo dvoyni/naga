@@ -34,10 +34,10 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/gogpu/naga/frontend"
-	"github.com/gogpu/naga/glsl"
-	"github.com/gogpu/naga/internal/testtools"
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/frontend"
+	"github.com/dvoyni/naga/glsl"
+	"github.com/dvoyni/naga/internal/testtools"
+	"github.com/dvoyni/naga/ir"
 )
 
 // glslDialectCorpusDir holds one subdirectory per dialect; every file in it is

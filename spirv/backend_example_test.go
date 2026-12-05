@@ -3,8 +3,8 @@ package spirv_test
 import (
 	"fmt"
 
-	"github.com/gogpu/naga/ir"
-	"github.com/gogpu/naga/spirv"
+	"github.com/dvoyni/naga/ir"
+	"github.com/dvoyni/naga/spirv"
 )
 
 // Example_backendCompile demonstrates compiling an IR module to SPIR-V.

@@ -5,8 +5,8 @@ import (
 	"reflect"
 	"testing"
 
-	"github.com/gogpu/naga/internal/irutil"
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/internal/irutil"
+	"github.com/dvoyni/naga/ir"
 )
 
 // The operands of an expression and of a statement are walked by

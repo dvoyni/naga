@@ -5,7 +5,7 @@ import (
 	"math"
 	"testing"
 
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/ir"
 )
 
 func afv(xs ...float64) Value {

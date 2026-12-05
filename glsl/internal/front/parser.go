@@ -1,6 +1,6 @@
 package front
 
-import "github.com/gogpu/naga/ir"
+import "github.com/dvoyni/naga/ir"
 
 // parser parses the classified tokens of one GLSL source into its AST. It is a
 // recursive-descent parser with one token of backtracking, Rust naga's

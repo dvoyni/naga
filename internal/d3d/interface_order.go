@@ -3,7 +3,7 @@ package d3d
 import (
 	"sort"
 
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/ir"
 )
 
 // EntryInterfaceOrder ranks an entry-point struct member's binding for

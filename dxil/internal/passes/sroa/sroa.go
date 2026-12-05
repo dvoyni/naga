@@ -27,8 +27,8 @@
 package sroa
 
 import (
-	"github.com/gogpu/naga/internal/irutil"
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/internal/irutil"
+	"github.com/dvoyni/naga/ir"
 )
 
 // Run performs SROA on fn, decomposing eligible struct locals into

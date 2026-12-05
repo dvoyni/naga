@@ -4,9 +4,9 @@
 package dxil
 
 import (
-	"github.com/gogpu/naga/internal/unsupported"
-	"github.com/gogpu/naga/ir"
-	"github.com/gogpu/naga/valid"
+	"github.com/dvoyni/naga/internal/unsupported"
+	"github.com/dvoyni/naga/ir"
+	"github.com/dvoyni/naga/valid"
 )
 
 // SupportedCapabilities returns the optional capabilities the DXIL backend

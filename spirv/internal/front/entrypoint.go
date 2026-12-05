@@ -1,7 +1,7 @@
 package front
 
 import (
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/ir"
 )
 
 // processEntryPoint builds the wrapper of one entry point, as Rust naga's

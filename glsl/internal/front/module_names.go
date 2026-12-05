@@ -33,7 +33,7 @@ package front
 import (
 	"strings"
 
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/ir"
 )
 
 // reservedIdentifierPrefix is the prefix GLSL reserves for the implementation

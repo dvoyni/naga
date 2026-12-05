@@ -6,8 +6,8 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/gogpu/naga/internal/testtools"
-	"github.com/gogpu/naga/spirv"
+	"github.com/dvoyni/naga/internal/testtools"
+	"github.com/dvoyni/naga/spirv"
 )
 
 // TestSPIRVLayoutFreeLocals: from SPIR-V 1.5 Vulkan forbids ArrayStride,

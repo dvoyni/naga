@@ -3,8 +3,8 @@ package valid_test
 import (
 	"testing"
 
-	"github.com/gogpu/naga/ir"
-	"github.com/gogpu/naga/valid"
+	"github.com/dvoyni/naga/ir"
+	"github.com/dvoyni/naga/valid"
 )
 
 // locationModule is a vertex entry point whose arguments are the types in

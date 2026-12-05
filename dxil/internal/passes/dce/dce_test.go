@@ -3,8 +3,8 @@ package dce
 import (
 	"testing"
 
-	"github.com/gogpu/naga/internal/ssa"
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/internal/ssa"
+	"github.com/dvoyni/naga/ir"
 )
 
 // scalarTypeHandle appends a scalar type to mod.Types and returns its handle.

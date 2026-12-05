@@ -4,7 +4,7 @@ package front
 // offsets, array strides and struct spans of interface blocks and struct
 // definitions.
 
-import "github.com/gogpu/naga/ir"
+import "github.com/dvoyni/naga/ir"
 
 // minUniformAlignment is the base alignment std140 rounds every array and
 // matrix to: the alignment of a vec4 in basic machine units (OpenGL spec

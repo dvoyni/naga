@@ -3,7 +3,7 @@ package valid
 import (
 	"fmt"
 
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/ir"
 )
 
 // This file prints IR types as Rust's derived Debug prints naga's TypeInner,

@@ -12,10 +12,10 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/gogpu/naga/backend"
-	"github.com/gogpu/naga/glsl"
-	"github.com/gogpu/naga/internal/testtools"
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/backend"
+	"github.com/dvoyni/naga/glsl"
+	"github.com/dvoyni/naga/internal/testtools"
+	"github.com/dvoyni/naga/ir"
 )
 
 const clampedStore = "gl_FragDepth = clamp(%s, _immediates_binding_fs.naga_frag_depth_min, _immediates_binding_fs.naga_frag_depth_max);"

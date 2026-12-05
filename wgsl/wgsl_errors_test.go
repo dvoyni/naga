@@ -4,7 +4,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/gogpu/naga/wgsl/internal/parser"
+	"github.com/dvoyni/naga/wgsl/internal/parser"
 )
 
 // tryParse runs the parser alone, so a test of a syntax error cannot pass on

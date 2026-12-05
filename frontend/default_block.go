@@ -1,6 +1,6 @@
 package frontend
 
-import "github.com/gogpu/naga/ir"
+import "github.com/dvoyni/naga/ir"
 
 // DefaultBlockName is the name of the uniform block the GLSL frontend
 // synthesizes for the plain (non-block) uniforms of a GL 3.30 core or ES 3.00

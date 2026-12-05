@@ -3,7 +3,7 @@ package front
 import (
 	"testing"
 
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/ir"
 )
 
 // TestCalculateOffsetScalarsAndVectors is the OpenGL spec's std140 rules 1-3

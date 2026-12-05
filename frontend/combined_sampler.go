@@ -1,6 +1,6 @@
 package frontend
 
-import "github.com/gogpu/naga/ir"
+import "github.com/dvoyni/naga/ir"
 
 // CombinedImageSamplerPolicy selects the treatment of combined image samplers.
 type CombinedImageSamplerPolicy uint8

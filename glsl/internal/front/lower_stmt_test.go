@@ -5,7 +5,7 @@ import (
 	"slices"
 	"testing"
 
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/ir"
 )
 
 // This file tests the statement lowering against the shapes Rust naga builds

@@ -1,8 +1,8 @@
 package front
 
 import (
-	"github.com/gogpu/naga/ir"
-	"github.com/gogpu/naga/spirv/internal/spvenums"
+	"github.com/dvoyni/naga/ir"
+	"github.com/dvoyni/naga/spirv/internal/spvenums"
 )
 
 // LookupSampledImage is Rust naga's LookupSampledImage: the image and sampler

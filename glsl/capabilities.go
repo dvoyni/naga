@@ -3,7 +3,7 @@
 
 package glsl
 
-import "github.com/gogpu/naga/valid"
+import "github.com/dvoyni/naga/valid"
 
 // SupportedCapabilities returns the optional capabilities the GLSL backend can
 // write. Compile refuses a module that needs a capability outside this set

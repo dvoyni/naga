@@ -1,6 +1,6 @@
 package valid
 
-import "github.com/gogpu/naga/ir"
+import "github.com/dvoyni/naga/ir"
 
 // MissingByValidation is the capabilities Validate finds missing with the
 // set supported, the oracle MissingCapabilities is tested against: the

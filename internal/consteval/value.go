@@ -3,7 +3,7 @@ package consteval
 import (
 	"fmt"
 
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/ir"
 )
 
 // Value is the operand and result of the numeric kernel: a scalar, or a

@@ -7,7 +7,7 @@ import (
 	"fmt"
 	"maps"
 
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/ir"
 )
 
 // depthArg is an argument of a function: the function's handle and the

@@ -3,8 +3,8 @@ package front
 import (
 	"sort"
 
-	"github.com/gogpu/naga/ir"
-	"github.com/gogpu/naga/spirv/internal/spvenums"
+	"github.com/dvoyni/naga/ir"
+	"github.com/dvoyni/naga/spirv/internal/spvenums"
 )
 
 // parseFunction parses one OpFunction through OpFunctionEnd into

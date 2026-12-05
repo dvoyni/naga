@@ -3,8 +3,8 @@ package lower
 import (
 	"testing"
 
-	"github.com/gogpu/naga/ir"
-	"github.com/gogpu/naga/wgsl/internal/parser"
+	"github.com/dvoyni/naga/ir"
+	"github.com/dvoyni/naga/wgsl/internal/parser"
 )
 
 func TestLowerer_TypeInference(t *testing.T) {

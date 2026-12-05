@@ -3,7 +3,7 @@ package lower
 import (
 	"testing"
 
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/ir"
 )
 
 // TestInt16Types: under `enable wgpu_int16;` the predeclared types i16 and

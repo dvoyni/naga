@@ -6,7 +6,7 @@ package codegen
 import (
 	"testing"
 
-	"github.com/gogpu/naga/internal/d3d"
+	"github.com/dvoyni/naga/internal/d3d"
 )
 
 func TestNamer_Call(t *testing.T) {

@@ -3,8 +3,8 @@ package valid_test
 import (
 	"testing"
 
-	"github.com/gogpu/naga/ir"
-	"github.com/gogpu/naga/valid"
+	"github.com/dvoyni/naga/ir"
+	"github.com/dvoyni/naga/valid"
 )
 
 // storageVariable returns the module's storage global, or fails the test.

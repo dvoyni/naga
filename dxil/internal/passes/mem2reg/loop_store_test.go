@@ -6,8 +6,8 @@ package mem2reg
 import (
 	"testing"
 
-	"github.com/gogpu/naga/ir"
-	"github.com/gogpu/naga/wgsl"
+	"github.com/dvoyni/naga/ir"
+	"github.com/dvoyni/naga/wgsl"
 )
 
 // TestRunKeepsStoreBeforeLoopOfLoopStoredVariable: a variable stored inside

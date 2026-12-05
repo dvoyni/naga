@@ -16,7 +16,7 @@ import (
 	"errors"
 	"strconv"
 
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/ir"
 )
 
 // BoundsCheckPolicy is how generated code handles an index that is out of

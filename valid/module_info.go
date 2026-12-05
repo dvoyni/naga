@@ -1,6 +1,6 @@
 package valid
 
-import "github.com/gogpu/naga/ir"
+import "github.com/dvoyni/naga/ir"
 
 // GlobalUse is how a function uses a global variable: Rust naga's
 // valid::GlobalUse.

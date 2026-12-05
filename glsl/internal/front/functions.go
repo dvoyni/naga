@@ -7,7 +7,7 @@ package front
 import (
 	"reflect"
 
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/ir"
 )
 
 // loweredArg is one already-lowered call argument with the span it was

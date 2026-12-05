@@ -3,8 +3,8 @@ package emit
 import (
 	"testing"
 
-	"github.com/gogpu/naga/dxil/internal/viewid"
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/dxil/internal/viewid"
+	"github.com/dvoyni/naga/ir"
 )
 
 // TestInputUsedMaskClamping verifies that InputUsedMasks values (0xFF for

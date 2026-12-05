@@ -13,8 +13,8 @@ import (
 	"strings"
 	"unicode/utf8"
 
-	"github.com/gogpu/naga/frontend"
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/frontend"
+	"github.com/dvoyni/naga/ir"
 )
 
 // Location returns the line and column of the first label in source, and

@@ -7,7 +7,7 @@ import (
 	"slices"
 	"testing"
 
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/ir"
 )
 
 // typeHandleOffset is what the remap table adds to every type handle.

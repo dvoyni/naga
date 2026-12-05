@@ -4,8 +4,8 @@
 package codegen
 
 import (
-	"github.com/gogpu/naga/backend"
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/backend"
+	"github.com/dvoyni/naga/ir"
 )
 
 // The backend writes Options.LangVersion and never raises it: a feature of a

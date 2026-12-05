@@ -19,8 +19,8 @@ package front
 // glslang refuses the declaration too.
 
 import (
-	"github.com/gogpu/naga/frontend"
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/frontend"
+	"github.com/dvoyni/naga/ir"
 )
 
 // defaultBlockName names the synthesized block in the module and is the key a

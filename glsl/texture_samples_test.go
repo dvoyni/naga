@@ -15,9 +15,9 @@ import (
 	"fmt"
 	"testing"
 
-	"github.com/gogpu/naga/glsl"
-	"github.com/gogpu/naga/ir"
-	"github.com/gogpu/naga/valid"
+	"github.com/dvoyni/naga/glsl"
+	"github.com/dvoyni/naga/ir"
+	"github.com/dvoyni/naga/valid"
 )
 
 // TestTextureSamplesLowersToNumSamples parses a fragment shader that asks the

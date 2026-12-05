@@ -4,7 +4,7 @@
 package codegen
 
 import (
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/ir"
 )
 
 // reachableSet tracks which IR entities are reachable from a specific entry point.

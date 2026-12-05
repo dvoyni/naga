@@ -1,8 +1,8 @@
 package front
 
 import (
-	"github.com/gogpu/naga/frontend"
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/frontend"
+	"github.com/dvoyni/naga/ir"
 )
 
 // This file names the GLSL builtin variables the parser meets without a

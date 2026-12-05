@@ -3,8 +3,8 @@ package emit
 import (
 	"testing"
 
-	"github.com/gogpu/naga/dxil/internal/module"
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/dxil/internal/module"
+	"github.com/dvoyni/naga/ir"
 )
 
 // TestEmitSwitchNonEmptyFallThrough pins the DXIL block structure of a switch

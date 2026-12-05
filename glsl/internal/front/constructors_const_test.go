@@ -8,7 +8,7 @@ package front
 import (
 	"testing"
 
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/ir"
 )
 
 // TestConstructorArrayOfOneArgument is constructor_single's array arm

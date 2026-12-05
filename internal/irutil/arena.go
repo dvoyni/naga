@@ -3,7 +3,7 @@ package irutil
 import (
 	"math"
 
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/ir"
 )
 
 // ArenaIndex returns n, the length of an IR arena, as the 32-bit index the

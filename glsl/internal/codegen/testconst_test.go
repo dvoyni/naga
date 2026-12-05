@@ -1,6 +1,6 @@
 package codegen
 
-import "github.com/gogpu/naga/ir"
+import "github.com/dvoyni/naga/ir"
 
 // testConst describes a constant of a test module by its value: a literal,
 // the zero value of its type, or a composite of earlier constants' values.

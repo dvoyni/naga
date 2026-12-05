@@ -3,7 +3,7 @@
 
 package dxil
 
-import "github.com/gogpu/naga/ir"
+import "github.com/dvoyni/naga/ir"
 
 // BindTarget specifies the DXIL register binding for a resource.
 // DXIL uses (space, register) just like HLSL — a resource declared at

@@ -18,7 +18,7 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/gogpu/naga/spirv/internal/spvenums/gen"
+	"github.com/dvoyni/naga/spirv/internal/spvenums/gen"
 )
 
 func main() {

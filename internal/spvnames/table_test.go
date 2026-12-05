@@ -7,7 +7,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/gogpu/naga/internal/spvnames/gen"
+	"github.com/dvoyni/naga/internal/spvnames/gen"
 )
 
 // TestTableMatchesVendoredHeaders regenerates the capability table from the

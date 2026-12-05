@@ -1,6 +1,6 @@
 package front
 
-import "github.com/gogpu/naga/ir"
+import "github.com/dvoyni/naga/ir"
 
 // This file defines the AST the GLSL parser builds: the HIR expression kinds of
 // Rust naga's front/glsl/ast.rs (HirExprKind, ast.rs:118-178), the qualifier

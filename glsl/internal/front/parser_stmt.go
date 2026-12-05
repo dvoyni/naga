@@ -1,6 +1,6 @@
 package front
 
-import "github.com/gogpu/naga/ir"
+import "github.com/dvoyni/naga/ir"
 
 // This file parses statements, Rust naga's parser/functions.rs: the compound
 // statement and its scope, declarations used as statements, expressions used as

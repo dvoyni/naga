@@ -1,7 +1,7 @@
 package consteval
 
 import (
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/ir"
 )
 
 // Behavior selects what the evaluator may leave unevaluated, like Rust

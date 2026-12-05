@@ -1,8 +1,8 @@
 package codegen
 
 import (
-	"github.com/gogpu/naga/internal/typifier"
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/internal/typifier"
+	"github.com/dvoyni/naga/ir"
 )
 
 // hasExprType reports whether expression h of the function being written

@@ -36,8 +36,8 @@
 package viewid
 
 import (
-	"github.com/gogpu/naga/internal/typifier"
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/internal/typifier"
+	"github.com/dvoyni/naga/ir"
 )
 
 // Deps holds the computed dependency information for a graphics entry

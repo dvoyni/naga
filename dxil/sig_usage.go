@@ -1,8 +1,8 @@
 package dxil
 
 import (
-	"github.com/gogpu/naga/internal/irutil"
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/internal/irutil"
+	"github.com/dvoyni/naga/ir"
 )
 
 // inputUsageKey identifies a signature element by its flat input index.

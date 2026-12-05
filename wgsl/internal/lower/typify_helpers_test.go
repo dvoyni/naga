@@ -3,8 +3,8 @@ package lower
 import (
 	"testing"
 
-	"github.com/gogpu/naga/internal/typifier"
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/internal/typifier"
+	"github.com/dvoyni/naga/ir"
 )
 
 // typesOf types fn, a function of m, as every backend types it.

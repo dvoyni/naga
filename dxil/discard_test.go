@@ -6,7 +6,7 @@ package dxil
 import (
 	"testing"
 
-	"github.com/gogpu/naga/dxil/internal/module"
+	"github.com/dvoyni/naga/dxil/internal/module"
 )
 
 // TestDiscardEmitsDxOpDiscard (P0-DXIL-068): WGSL discard is dx.op.discard

@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"math"
 
-	"github.com/gogpu/naga/ir"
+	"github.com/dvoyni/naga/ir"
 )
 
 // ppBlock is one open conditional block.
